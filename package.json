@@ -1,0 +1,42 @@
+{
+  "name": "pipeline-auto-healer",
+  "version": "1.0.0",
+  "description": "Autonomous CI/CD self-healing agent that detects pipeline failures, generates code fixes via LLM, and opens verified Merge Requests.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "test": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "gitlab",
+    "cicd",
+    "self-healing",
+    "ai-agent",
+    "pipeline",
+    "devops"
+  ],
+  "author": "Pipeline Auto-Healer Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "simple-git": "^3.27.0",
+    "winston": "^3.14.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^22.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.6.0"
+  }
+}
